@@ -1,0 +1,17 @@
+.history/
+**/__pycache__/
+*.py[cod]
+
+.env
+.env.*
+!.env.example
+
+*.db
+*.sqlite
+*.sqlite3
+
+node_modules/
+.venv/
+venv/
+dist/
+build/
